@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:42:45 +0000</lastBuildDate>
-    <item>
-      <title>Comunicato del 27 febbraio 2026</title>
-      <link>https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-27-febbraio-2026</link>
-      <description>Differimento del termine per la deliberazione del bilancio di previsione 2026/2028 degli enti locali della Regione Calabria, della Regione autonoma della Sardegna e della Regione Siciliana.</description>
-      <guid isPermaLink="false">https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-27-febbraio-2026</guid>
-      <pubDate>Fri, 27 Feb 2026 09:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 12:57:45 +0000</lastBuildDate>
     <item>
       <title>Comunicato del 9 marzo 2026</title>
       <link>https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-9-marzo-2026</link>
@@ -428,6 +421,13 @@
       <description>Fondo per la legalità e per la tutela degli amministratori locali vittime di atti intimidatori. Comunicazione di avvenuto pagamento.</description>
       <guid isPermaLink="false">https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-14-dicembre-2026</guid>
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comunicato del 16 dicembre 2026</title>
+      <link>https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-16-dicembre-2026</link>
+      <description>Nomina, del commissario sindaco nei comuni inadempienti, di cui all’articolo 1 del decreto del Ministero dell’interno, di concerto con il Ministero dell’economia e delle finanze, del 6 giugno 2024, annualità 2025</description>
+      <guid isPermaLink="false">https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-16-dicembre-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
