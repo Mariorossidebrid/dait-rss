@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:47:20 +0000</lastBuildDate>
-    <item>
-      <title>Comunicato del 10 marzo 2026</title>
-      <link>https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-10-marzo-2026</link>
-      <description>Utilizzo dell’accantonamento sulla dotazione del Fondo di solidarietà comunale 2025, a seguito di verifiche dei valori utilizzati nel riparto</description>
-      <guid isPermaLink="false">https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-10-marzo-2026</guid>
-      <pubDate>Tue, 10 Mar 2026 09:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 12:18:07 +0000</lastBuildDate>
     <item>
       <title>Comunicato del 13 marzo 2026</title>
       <link>https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-13-marzo-2026</link>
@@ -428,6 +421,13 @@
       <description>Riparto del Fondo destinato alla promozione dell’economia locale per l’anno 2025</description>
       <guid isPermaLink="false">https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-17-dicembre-2026</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comunicato del 22 dicembre 2026</title>
+      <link>https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-22-dicembre-2026</link>
+      <description>Approvazione dell'Elenco dei revisori dei conti degli enti locali, con efficacia dal 1° gennaio 2027, riferito agli enti locali appartenenti al territorio delle regioni a statuto ordinario.</description>
+      <guid isPermaLink="false">https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-22-dicembre-2026</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
